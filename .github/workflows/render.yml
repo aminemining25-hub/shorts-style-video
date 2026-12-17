@@ -61,7 +61,7 @@ jobs:
             --quality ${{ github.event.inputs.quality }} \
             --format ${{ github.event.inputs.format }} \
             --fps ${{ github.event.inputs.fps }} \
-            --concurrency 4
+            --workers 4
 
       - name: Verify output
         run: |
