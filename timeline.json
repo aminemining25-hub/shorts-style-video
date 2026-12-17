@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30.001,
+    "dur": 65.181,
+    "clock": "voice",
+    "hookWaiver": false
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.733,
+      "beats": {
+        "hook_headline": 0,
+        "hook_subtext": 0.4,
+        "early_cta": 2.8,
+        "persistent_cta": 3
+      },
+      "transitionOut": { "why": "hard cut to problem panel" }
+    },
+    {
+      "id": "problem",
+      "start": 3.733,
+      "end": 9.166,
+      "beats": {
+        "problem_panel": 3.733,
+        "bullet_1": 4.533,
+        "bullet_2": 5.333,
+        "bullet_3": 6.133,
+        "counter_hours": 7.233
+      },
+      "transitionOut": { "why": "hard cut to solution walkthrough" }
+    },
+    {
+      "id": "solution",
+      "start": 9.166,
+      "end": 44.032,
+      "beats": {
+        "step1_record": 9.166,
+        "step1_progress": 10.166,
+        "step2_review": 17.166,
+        "step2_progress": 18.166,
+        "step3_deploy": 25.166,
+        "step3_progress": 26.166,
+        "results_reveal": 33.166,
+        "counter_time": 34.166
+      },
+      "transitionOut": { "why": "hard cut to payoff" }
+    },
+    {
+      "id": "payoff",
+      "start": 44.032,
+      "end": 65.181,
+      "beats": {
+        "payoff_headline": 44.032,
+        "social_proof": 45.032,
+        "counter_users": 47.032,
+        "hero_cta": 54.032,
+        "trust_badge": 60.032
+      }
+    }
+  ],
+  "texts": [
+    { "what": "Stop Wasting Time on Manual Tasks", "from": 0, "to": 3.733, "role": "hook", "px": 84 },
+    { "what": "Automate it in 30 seconds with this trick", "from": 0.4, "to": 3.733, "role": "term", "px": 48 },
+    { "what": "Try Free", "from": 2.8, "to": 3.733, "role": "cta", "px": 48 },
+    { "what": "Get Started Free", "from": 3, "to": 65.181, "role": "cta", "px": 48 },
+    { "what": "The Problem", "from": 3.733, "to": 9.166, "px": 32 },
+    { "what": "You're copying data manually every day", "from": 3.733, "to": 9.166, "px": 28 },
+    { "what": "Hours lost to copy-paste", "from": 4.533, "to": 9.166, "px": 28 },
+    { "what": "Errors from fatigue", "from": 5.333, "to": 9.166, "px": 28 },
+    { "what": "No time for real work", "from": 6.133, "to": 9.166, "px": 28 },
+    { "what": "40+ hours/week wasted", "from": 7.233, "to": 9.166, "role": "term", "px": 120 },
+    { "what": "Step 1: Record Your Flow", "from": 9.166, "to": 17.166, "px": 32 },
+    { "what": "Open the tool and hit Record — do your task once", "from": 9.166, "to": 17.166, "px": 28 },
+    { "what": "Step 2: Review & Edit", "from": 17.166, "to": 25.166, "px": 32 },
+    { "what": "Trim the fluff, add logic — loops, conditions, variables", "from": 17.166, "to": 25.166, "px": 28 },
+    { "what": "Step 3: Deploy & Schedule", "from": 25.166, "to": 33.166, "px": 32 },
+    { "what": "One click to production — runs on your schedule", "from": 25.166, "to": 33.166, "px": 28 },
+    { "what": "The Result", "from": 33.166, "to": 44.032, "px": 32 },
+    { "what": "30s setup time", "from": 34.166, "to": 44.032, "role": "term", "px": 120 },
+    { "what": "Runs forever automatically", "from": 34.166, "to": 44.032, "px": 28 },
+    { "what": "Your Time Is Worth More", "from": 44.032, "to": 65.181, "role": "headline", "px": 72 },
+    { "what": "Join 50,000+ builders who automated their busywork", "from": 45.032, "to": 65.181, "px": 36 },
+    { "what": "50K+ active users", "from": 47.032, "to": 52.032, "role": "term", "px": 120 },
+    { "what": "Start Free Today", "from": 54.032, "to": 65.181, "role": "cta", "px": 48 },
+    { "what": "No credit card • Cancel anytime • SOC2 certified", "from": 60.032, "to": 65.181, "px": 28 }
+  ],
+  "cuts": [3.733, 9.166, 44.032],
+  "hero": { "t": 54.032, "what": "Final CTA pulse — hero moment" },
+  "silences": [
+    { "from": 53.5, "to": 54.032, "purpose": "pre-payoff silence before hero CTA" }
+  ],
+  "terms": ["automate", "setup time", "deploy", "record", "schedule"],
+  "vo": [
+    {
+      "id": "hook_vo",
+      "text": "Stop wasting time on manual tasks. Automate it in 30 seconds with this trick.",
+      "status": "ESTIMATED"
+    },
+    {
+      "id": "problem_vo",
+      "text": "The problem is you're copying data manually every day. Hours lost to copy-paste, errors from fatigue, no time for real work. That's 40 plus hours a week wasted.",
+      "status": "ESTIMATED"
+    },
+    {
+      "id": "solution_vo",
+      "text": "Step one: record your flow. Open the tool and hit record — do your task once. Step two: review and edit. Trim the fluff, add logic — loops, conditions, variables. Step three: deploy and schedule. One click to production — runs on your schedule. The result: 30 seconds setup time, runs forever automatically.",
+      "status": "ESTIMATED"
+    },
+    {
+      "id": "payoff_vo",
+      "text": "Your time is worth more. Join 50,000 plus builders who automated their busywork. 50K plus active users. Start free today. No credit card, cancel anytime, SOC2 certified.",
+      "status": "ESTIMATED"
+    }
+  ],
+  "captions": [
+    { "text": "Stop wasting time on manual tasks", "from": 0, "to": 3.733 },
+    { "text": "Automate it in 30 seconds with this trick", "from": 0.4, "to": 3.733 },
+    { "text": "Try free", "from": 2.8, "to": 3.733 },
+    { "text": "Get started free", "from": 3, "to": 65.181 },
+    { "text": "The problem: you're copying data manually every day", "from": 3.733, "to": 9.166 },
+    { "text": "Hours lost to copy-paste", "from": 4.533, "to": 9.166 },
+    { "text": "Errors from fatigue", "from": 5.333, "to": 9.166 },
+    { "text": "No time for real work", "from": 6.133, "to": 9.166 },
+    { "text": "40+ hours per week wasted", "from": 7.233, "to": 9.166 },
+    { "text": "Step 1: Record your flow", "from": 9.166, "to": 17.166 },
+    { "text": "Open the tool and hit record — do your task once", "from": 9.166, "to": 17.166 },
+    { "text": "Step 2: Review and edit", "from": 17.166, "to": 25.166 },
+    { "text": "Trim the fluff, add logic — loops, conditions, variables", "from": 17.166, "to": 25.166 },
+    { "text": "Step 3: Deploy and schedule", "from": 25.166, "to": 33.166 },
+    { "text": "One click to production — runs on your schedule", "from": 25.166, "to": 33.166 },
+    { "text": "The result: 30 seconds setup time, runs forever automatically", "from": 33.166, "to": 44.032 },
+    { "text": "Your time is worth more", "from": 44.032, "to": 65.181 },
+    { "text": "Join 50,000+ builders who automated their busywork", "from": 45.032, "to": 65.181 },
+    { "text": "50K+ active users", "from": 47.032, "to": 52.032 },
+    { "text": "Start free today", "from": 54.032, "to": 65.181 },
+    { "text": "No credit card • Cancel anytime • SOC2 certified", "from": 60.032, "to": 65.181 }
+  ]
+}
