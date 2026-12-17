@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: read
-      actions: write  # for uploading artifacts
+      actions: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -35,7 +35,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
 
       - name: Install system dependencies
         run: |
@@ -44,7 +43,7 @@ jobs:
             libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 \
             libcups2 libdrm2 libxkbcommon0 libxcomposite1 \
             libxdamage1 libxfixes3 libxrandr2 libgbm1 \
-            libasound2 libatspi2.0-0 libxshmfence1 \
+            libasound2t64 libatspi2.0-0 libxshmfence1 \
             fonts-liberation fonts-noto-color-emoji \
             ffmpeg
 
@@ -53,11 +52,6 @@ jobs:
 
       - name: Verify HyperFrames install
         run: hyperframes doctor
-
-      - name: Copy project files
-        run: |
-          # The project is already in the repo root
-          ls -la
 
       - name: Render video
         id: render
@@ -102,7 +96,6 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "Download the artifact from the workflow run summary." >> $GITHUB_STEP_SUMMARY
 
-  # Optional: Render a preview frame for quick validation
   preview:
     name: Preview Frame
     runs-on: ubuntu-24.04
@@ -123,8 +116,9 @@ jobs:
             libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 \
             libcups2 libdrm2 libxkbcommon0 libxcomposite1 \
             libxdamage1 libxfixes3 libxrandr2 libgbm1 \
-            libasound2 libatspi2.0-0 libxshmfence1 \
-            fonts-liberation fonts-noto-color-emoji
+            libasound2t64 libatspi2.0-0 libxshmfence1 \
+            fonts-liberation fonts-noto-color-emoji \
+            ffmpeg
 
       - name: Install HyperFrames globally
         run: npm install -g hyperframes@latest
